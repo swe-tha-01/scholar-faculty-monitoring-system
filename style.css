@@ -1,0 +1,72 @@
+body {
+    background:linear-gradient(to right,#ccff66,#339933);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#header {
+    background-color: black; /* Dark Cyan color for heading background */
+    color: #FFF; /* White text color for heading */
+    padding: 10px;
+    text-align: center;
+    position: relative; /* Position relative for image positioning */
+
+}
+h2{
+    text-align: center;
+    color:white;
+}
+
+
+
+
+#login-container {
+    width: 400px;
+    margin: 100px auto;
+    background-color:linear-gradient(to right,#ccff66,#339933);
+    color:white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+}
+
+input[type="text"],
+input[type="password"] {
+    color:black;
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 3px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+
+input[type="submit"] {
+    background-color: #008B8B; /* Dark Cyan color for submit button */
+    color: #FFF;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin:auto;
+}
+
+input[type="submit"]:hover {
+    background-color: darkgreen; /* Lighter Cyan color on hover */
+}
+
+a {
+    color: black; /* Dark Cyan color for links */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+

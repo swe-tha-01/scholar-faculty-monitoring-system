@@ -1,0 +1,108 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #ccff66, #339933);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: linear-gradient(to right, #ccff66, #339933);
+    padding: 20px;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+}
+
+h2 {
+    text-align: center;
+    color: black;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+
+label {
+    margin: 10px 0;
+    color: black;
+}
+
+input {
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid black;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.previous-button {
+    background-color: #ccc;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px; /* Added border-radius to make it rounded */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); /* Added box-shadow for a slight shadow effect */
+    transition: background-color 0.3s ease;
+}
+
+.search-button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px; /* Added border-radius to make it rounded */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); /* Added box-shadow for a slight shadow effect */
+    transition: background-color 0.3s ease;
+}
+   
+
+.add-button {
+    background-color: #ffcc00; /* Yellow */
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px; /* Added border-radius to make it rounded */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); /* Added box-shadow for a slight shadow effect */
+    transition: background-color 0.3s ease;
+}
+
+
+
+.display-button {
+    background-color: #51ff00; /* Green */
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px; /* Added border-radius to make it rounded */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); /* Added box-shadow for a slight shadow effect */
+    transition: background-color 0.3s ease;
+   
+}
+
+.delete-button {
+    background-color: #ff4d4d; /* Red */
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px; /* Added border-radius to make it rounded */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); /* Added box-shadow for a slight shadow effect */
+    transition: background-color 0.3s ease;
+   
+}
